@@ -7,6 +7,7 @@ DOMAIN-SUFFIX,twitter-ero-video-ranking.com
 # ---影视 相关 ---
 DOMAIN-SUFFIX,www.lwgod.tv
 DOMAIN-SUFFIX,321n.net
+DOMAIN-SUFFIX,video.twimg.com
 
 # ---hermes agent 相关 ---
 DOMAIN-SUFFIX,nousresearch.com
