@@ -137,6 +137,8 @@ dns:
     - +.push.apple.com
     - '+.home-assistant.io'
     - 'checkonline.home-assistant.io'
+    - '+.tailscale.com'
+    - '+.ts.net'
  
 # ================================================================
 # 7. 出站策略：先选择业务策略，再由地区自动组挑选节点
