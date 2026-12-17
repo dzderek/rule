@@ -6,8 +6,8 @@ DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,ld246.com
 
 # ---tailscale 相关 ---
-DOMAIN-SUFFIX,tailscale.com
-DOMAIN-SUFFIX,ts.net
+#DOMAIN-SUFFIX,tailscale.com
+#DOMAIN-SUFFIX,ts.net
 
 # ---小众 网页 ---
 DOMAIN-SUFFIX,qhkch.com
