@@ -139,10 +139,7 @@ dns:
     - 'checkonline.home-assistant.io'
     - '+.tailscale.com'
     - '+.ts.net'
-    - '+.github.com'
-    - '+.githubusercontent.com'
-    - '+.githubassets.com'
-    - '+.github.io'
+
  
 # ================================================================
 # 7. 出站策略：先选择业务策略，再由地区自动组挑选节点
